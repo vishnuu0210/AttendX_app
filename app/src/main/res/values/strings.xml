@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">AttendX</string>
+    <string name="greeting_student">Hi Student</string>
+    <string name="greeting_subtitle">Welcome to AttendX</string>
+    <string name="overall_attendance_label">OVERALL ATTENDANCE</string>
+    <string name="status_safe_zone">SAFE ZONE</string>
+    <string name="sample_percent">74.70%</string>
+    <string name="sample_lectures">124 / 166 lectures</string>
+    <string name="goal_label">Goal: 75%</string>
+    <string name="features_title">Features</string>
+    <string name="btn_attendance">Attendance</string>
+    <string name="btn_timetable">Timetable</string>
+    <string name="btn_tasks">Tasks</string>
+    <string name="btn_quiz">Quiz</string>
+    <string name="btn_import_pdf">Import PDF</string>
+</resources>
